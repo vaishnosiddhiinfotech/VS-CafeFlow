@@ -18,6 +18,10 @@ VS CafeFlow is designed to simplify restaurant operations by bringing customer o
 ### Live Demo
 https://vs-cafeflow.ai.studio/
 
+### Product Walkthrough
+https://github.com/vaishnosiddhiinfotech/VS-CafeFlow/blob/main/VS_CafeFlow_Demo_1080p.mp4
+
+
 ### Developed By
 **VaishnoSiddhi Info Tech**
 
